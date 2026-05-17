@@ -3,6 +3,7 @@ package net.honnef.lostintheshadowsmod;
 import com.mojang.logging.LogUtils;
 import net.honnef.lostintheshadowsmod.Item.ModCreativeModTabs;
 import net.honnef.lostintheshadowsmod.Item.Moditems;
+import net.honnef.lostintheshadowsmod.block.ModBlocks;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
@@ -32,6 +33,7 @@ public class LostInTheShadowsMod
         ModCreativeModTabs.register(modEventBus);
 
         Moditems.register(modEventBus);
+        ModBlocks.register(modEventBus);
 
         modEventBus.addListener(this::commonSetup);
         MinecraftForge.EVENT_BUS.register(this);

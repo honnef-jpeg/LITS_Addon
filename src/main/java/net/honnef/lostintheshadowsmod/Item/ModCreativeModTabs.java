@@ -1,6 +1,7 @@
 package net.honnef.lostintheshadowsmod.Item;
 
 import net.honnef.lostintheshadowsmod.LostInTheShadowsMod;
+import net.honnef.lostintheshadowsmod.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -20,6 +21,7 @@ public class ModCreativeModTabs {
                         pOutput.accept(Moditems.PO_BLACK_TEA.get());
                         pOutput.accept(Moditems.CAPSULAVAZIA.get());
 
+                        pOutput.accept(ModBlocks.EMPTY_BLOCK.get());
                     })
                     .build());
 
