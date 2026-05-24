@@ -1,7 +1,13 @@
 {
-  "item.lostintheshadowsmod.capsulavazia": "Capsula Vazia",
-  "item.lostintheshadowsmod.poblacktealeaf": "Po de Folha de Chá Preto",
-  "item.lostintheshadowsmod.pogreentealeaf": "Po de Folha de Chá Verde",
+  "item.lostintheshadowsmod.capsulavazia": "Cápsula Vazia",
+  "item.lostintheshadowsmod.poadrenaline": "Pó de Adrenalina",
+  "item.lostintheshadowsmod.poblacktealeaf": "Pó de Folha de Chá Preto",
+  "item.lostintheshadowsmod.posupresor": "Pó Supresor",
+  "item.lostintheshadowsmod.pogreentealeaf": "Pó de Folha de Chá Verde",
+  "item.lostintheshadowsmod.anxietypill": "Pílula Para Anciedade",
+  "item.lostintheshadowsmod.adrenalinepill": "Pílula de Adrenalina",
+  "item.lostintheshadowsmod.mixmedicines": "Mix de Medicamentos",
+
   "block.lostintheshadowsmod.empty_block": "Bloco do Vazio",
 
   "creativetab.lost_in_the_shadows_tab": "Lost In The Shadows"

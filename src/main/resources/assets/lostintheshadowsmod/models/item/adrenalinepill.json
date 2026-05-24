@@ -1,6 +1,6 @@
 {
   "parent": "item/generated",
   "textures": {
-    "layer0": "lostintheshadowsmod:item/poadrenaline"
+    "layer0": "lostintheshadowsmod:item/adrenalinepill"
   }
 }

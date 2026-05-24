@@ -1,7 +1,12 @@
 {
   "item.lostintheshadowsmod.capsulavazia": "Empty Capsule",
-  "item.lostintheshadowsmod.poblacktealeaf": "Po Black Tea Leaf",
-  "item.lostintheshadowsmod.pogreentealeaf": "Po Green Tea Leaf",
+  "item.lostintheshadowsmod.poadrenaline": "Adrenaline Dust",
+  "item.lostintheshadowsmod.poblacktealeaf": "Black Tea Leaf Dust",
+  "item.lostintheshadowsmod.posupresor": "Supresor Dust",
+  "item.lostintheshadowsmod.pogreentealeaf": "Green Tea Leaf Dust",
+  "item.lostintheshadowsmod.anxietypill": "Anxiety Pill",
+  "item.lostintheshadowsmod.adrenalinepill": "Adrenaline Pill",
+  "item.lostintheshadowsmod.mixmedicines": "Mix Medicines",
 
   "block.lostintheshadowsmod.empty_block": "Block from Empty",
 
