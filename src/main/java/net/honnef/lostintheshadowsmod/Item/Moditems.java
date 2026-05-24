@@ -15,6 +15,18 @@ public class Moditems {
             () -> new Item(new Item.Properties()));
     public static final RegistryObject<Item> PO_BLACK_TEA = ITEMS.register("poblacktealeaf",
             () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PO_GREEN_TEA = ITEMS.register("pogreentealeaf",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PO_SUPRESOR = ITEMS.register("posupresor",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> PO_ADRENALINE = ITEMS.register("poadrenaline",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ADRENALINE_PILL = ITEMS.register("adrenalinepill",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> ANXIETY_PILL = ITEMS.register("anxietypill",
+            () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> MIX_MEDICINES = ITEMS.register("mixmedicines",
+            () -> new Item(new Item.Properties()));
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);

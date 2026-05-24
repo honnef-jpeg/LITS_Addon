@@ -1,4 +1,8 @@
 {
   "item.lostintheshadowsmod.capsulavazia": "Capsula Vazia",
-  "item.lostintheshadowsmod.poblacktealeaf": "Po Black Tea Leaf"
+  "item.lostintheshadowsmod.poblacktealeaf": "Po de Folha de Chá Preto",
+  "item.lostintheshadowsmod.pogreentealeaf": "Po de Folha de Chá Verde",
+  "block.lostintheshadowsmod.empty_block": "Bloco do Vazio",
+
+  "creativetab.lost_in_the_shadows_tab": "Lost In The Shadows"
 }

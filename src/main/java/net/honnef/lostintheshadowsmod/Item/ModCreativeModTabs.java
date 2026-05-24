@@ -18,8 +18,14 @@ public class ModCreativeModTabs {
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(Moditems.PO_BLACK_TEA.get()))
                     .title(Component.translatable("creativetab.lost_in_the_shadows_tab"))
                     .displayItems((pParameters, pOutput) -> {
-                        pOutput.accept(Moditems.PO_BLACK_TEA.get());
                         pOutput.accept(Moditems.CAPSULAVAZIA.get());
+                        pOutput.accept(Moditems.PO_BLACK_TEA.get());
+                        pOutput.accept(Moditems.PO_GREEN_TEA.get());
+                        pOutput.accept(Moditems.PO_ADRENALINE.get());
+                        pOutput.accept(Moditems.PO_SUPRESOR.get());
+                        pOutput.accept(Moditems.ADRENALINE_PILL.get());
+                        pOutput.accept(Moditems.ANXIETY_PILL.get());
+                        pOutput.accept(Moditems.MIX_MEDICINES.get());
 
                         pOutput.accept(ModBlocks.EMPTY_BLOCK.get());
                     })
